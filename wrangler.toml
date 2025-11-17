@@ -1,0 +1,20 @@
+name = "contact-app-hono-htmx"
+main = "src/index.ts"
+compatibility_date = "2024-11-17"
+node_compat = true
+
+# Hyperdrive binding (optional - comment out if not using)
+# [[hyperdrive]]
+# binding = "HYPERDRIVE"
+# id = "your-hyperdrive-id"
+
+# Environment variables for Supabase
+# Set these in Cloudflare dashboard or use .dev.vars for local development
+# [vars]
+# SUPABASE_URL = "your-supabase-url"
+# SUPABASE_ANON_KEY = "your-supabase-anon-key"
+
+# For local development, create a .dev.vars file with:
+# SUPABASE_URL=your_supabase_url
+# SUPABASE_ANON_KEY=your_supabase_anon_key
+# DATABASE_URL=postgresql://user:password@host:5432/database

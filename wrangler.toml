@@ -1,7 +1,7 @@
 name = "contact-app-hono-htmx"
-main = "src/index.ts"
+main = "src/index.tsx"
 compatibility_date = "2024-11-17"
-node_compat = true
+compatibility_flags = ["nodejs_compat"]
 
 # Hyperdrive binding (optional - comment out if not using)
 # [[hyperdrive]]

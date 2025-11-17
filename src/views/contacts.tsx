@@ -99,14 +99,16 @@ export const ContactForm: FC<ContactFormProps> = ({ contact, errors = {} }) => {
   const isEdit = !!contact;
   const title = isEdit ? 'Edit Contact' : 'New Contact';
   const action = isEdit ? `/contacts/${contact.id}` : '/contacts';
-  const method = isEdit ? 'put' : 'post';
+  const hxAttributes = isEdit
+    ? { 'hx-put': action }
+    : { 'hx-post': action };
 
   return (
     <Layout title={title}>
       <h1>{title}</h1>
 
       <form
-        hx-{method}={action}
+        {...hxAttributes}
         hx-target="this"
         hx-swap="outerHTML"
       >
